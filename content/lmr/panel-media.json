@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "revision": "eba85ba5-569f-4130-87fc-4107c863c7f1",
+  "files": [
+    {
+      "id": "src-3c70cedd3d40049fa53bbb12",
+      "path": "apps/lmr/assets/source/panel-5c4485a797fe5fbbc4dd.png",
+      "digest": "3408d71c9070c2ffe7a887d3eaa7e655f875b9d2cd160ca8a6f545c4e5e04e96"
+    },
+    {
+      "id": "up-lmr-17577cd1e3103843e51e7eb5d40ec6ff",
+      "path": "apps/lmr/assets/source/panel-dc3be07b34f668e717d6.png",
+      "digest": "f494a0632c47c8b615d2e9ea56f2740dd7be7b54161925becf79b4d638763135"
+    }
+  ]
+}

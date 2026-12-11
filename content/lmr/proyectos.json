@@ -7,7 +7,11 @@
     "context": "Integración para la gestión de instalaciones del edificio.",
     "reference": "La referencia institucional menciona a Ingeniero Pellegrinet S.A.",
     "logo": "Ant-HPR.jpg",
-    "source": "Web oficial, Referencias; folleto institucional 2023, página 4."
+    "source": "Web oficial, Referencias; folleto institucional 2023, página 4.",
+    "status": "",
+    "description": "",
+    "formatting": {},
+    "photos": []
   },
   {
     "id": "baigorria",
@@ -17,7 +21,11 @@
     "context": "Automatización aplicada a infraestructura de abastecimiento de agua.",
     "reference": "La referencia institucional menciona a Ingeniero Pellegrinet S.A.",
     "logo": "Ant-ASSA.jpg",
-    "source": "Web oficial, Referencias; folleto institucional 2023, página 4."
+    "source": "Web oficial, Referencias; folleto institucional 2023, página 4.",
+    "status": "",
+    "description": "",
+    "formatting": {},
+    "photos": []
   },
   {
     "id": "gamma",
@@ -27,7 +35,11 @@
     "context": "Obra llave en mano, según la referencia institucional de LMR.",
     "reference": "",
     "logo": "Ant-Gamma.jpg",
-    "source": "Web oficial, Referencias; folleto institucional 2023, página 4."
+    "source": "Web oficial, Referencias; folleto institucional 2023, página 4.",
+    "status": "",
+    "description": "",
+    "formatting": {},
+    "photos": []
   },
   {
     "id": "reconquista",
@@ -37,7 +49,11 @@
     "context": "Integración de control para infraestructura de agua.",
     "reference": "",
     "logo": "Ant-ASSA.jpg",
-    "source": "Web oficial, Referencias; folleto institucional 2023, página 4."
+    "source": "Web oficial, Referencias; folleto institucional 2023, página 4.",
+    "status": "",
+    "description": "",
+    "formatting": {},
+    "photos": []
   },
   {
     "id": "carga-camiones",
@@ -47,7 +63,11 @@
     "context": "Control de procesos y medición aplicado a operaciones de carga.",
     "reference": "Proyecto incluido en el folleto institucional de LMR.",
     "logo": null,
-    "source": "Folleto institucional 2023, página 4."
+    "source": "Folleto institucional 2023, página 4.",
+    "status": "",
+    "description": "",
+    "formatting": {},
+    "photos": []
   },
   {
     "id": "efluentes",
@@ -57,6 +77,31 @@
     "context": "Solución llave en mano para tratamiento de efluentes, según el folleto institucional.",
     "reference": "",
     "logo": null,
-    "source": "Folleto institucional 2023, página 4."
+    "source": "Folleto institucional 2023, página 4.",
+    "status": "",
+    "description": "",
+    "formatting": {},
+    "photos": []
+  },
+  {
+    "id": "proyecto-qa-fff78eec",
+    "title": "Proyecto QA fff78eec",
+    "work": "Instalación de un sistema BMS integral.",
+    "sector": "Salud",
+    "status": "",
+    "description": "",
+    "client": "Cliente sintético QA",
+    "challenge": "Necesidad de prueba",
+    "solution": "Solución de prueba",
+    "result": "Resultado verificado en QA",
+    "formatting": {},
+    "logo": "panel-5c4485a797fe5fbbc4dd.png",
+    "photos": [
+      {
+        "image": "panel-dc3be07b34f668e717d6",
+        "alt": "Proyecto QA fff78eec",
+        "caption": "Instalación de un sistema BMS integral."
+      }
+    ]
   }
 ]

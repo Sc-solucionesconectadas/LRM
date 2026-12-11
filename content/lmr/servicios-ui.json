@@ -41,7 +41,7 @@
   ],
   "media": {
     "media-tension": {
-      "image": "hero",
+      "image": "panel-dc3be07b34f668e717d6",
       "alt": "Equipamiento de celdas de media tensión"
     },
     "baja-tension": {
@@ -108,7 +108,7 @@
     {
       "id": "media-tension",
       "artIndex": 0,
-      "title": "Media tensión y distribución eléctrica",
+      "title": "Servicio QA fff78eec",
       "summary": "Ingeniería, celdas y cableado para la distribución de energía en obras de media tensión.",
       "description": "Desarrollamos **ingeniería e instalamos celdas y cableado** para obras de media tensión. Coordinamos el equipamiento MT/BT y los requisitos técnicos de cada proyecto.",
       "highlights": [
@@ -122,7 +122,11 @@
         0,
         500,
         278
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": [],
+      "image": "panel-dc3be07b34f668e717d6",
+      "imageAlt": "Equipamiento de celdas de media tensión"
     },
     {
       "id": "baja-tension",
@@ -141,7 +145,9 @@
         0,
         527,
         281
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "automatizacion",
@@ -164,7 +170,8 @@
       "relatedProjects": [
         "baigorria",
         "efluentes"
-      ]
+      ],
+      "formatting": {}
     },
     {
       "id": "ingenieria",
@@ -183,7 +190,9 @@
         280,
         506,
         263
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "puesta-a-tierra",
@@ -202,7 +211,9 @@
         525,
         448,
         270
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "licitaciones",
@@ -221,7 +232,9 @@
         545,
         494,
         256
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "redes-y-fibra",
@@ -241,7 +254,8 @@
         430,
         275
       ],
-      "relatedProjects": []
+      "relatedProjects": [],
+      "formatting": {}
     },
     {
       "id": "seguridad",
@@ -260,7 +274,9 @@
         827,
         520,
         250
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "electromecanica",
@@ -279,7 +295,9 @@
         1075,
         550,
         315
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "asistencia",
@@ -298,7 +316,9 @@
         1080,
         497,
         315
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     }
   ]
 }

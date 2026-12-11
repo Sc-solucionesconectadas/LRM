@@ -1,13 +1,14 @@
 {
   "team": [
     {
-      "name": "Julián Maradona",
+      "name": "Persona QA fff78eec",
       "role": "Socio gerente",
-      "initials": "JM",
+      "initials": "PQ",
       "photo": null,
       "phone": "+54 341 6938211",
       "whatsapp": "5493416938211",
-      "email": "jmaradona@solution.com.ar"
+      "email": "jmaradona@solution.com.ar",
+      "formatting": {}
     },
     {
       "name": "Pablo Rodriguez",
@@ -16,7 +17,8 @@
       "photo": null,
       "phone": "+54 341 3911866",
       "whatsapp": "5493413911866",
-      "email": "prodriguez@solution.com.ar"
+      "email": "prodriguez@solution.com.ar",
+      "formatting": {}
     },
     {
       "name": "Carlos Langone",
@@ -25,7 +27,8 @@
       "photo": null,
       "phone": "+54 341 6636400",
       "whatsapp": "5493416636400",
-      "email": "carlosl@solution.com.ar"
+      "email": "carlosl@solution.com.ar",
+      "formatting": {}
     }
   ],
   "source": "Equipo publicado en Empresa de la web oficial, relevado el 27/10/2026. Confirmar vigencia antes de publicación.",
