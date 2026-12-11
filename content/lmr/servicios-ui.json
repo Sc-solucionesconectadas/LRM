@@ -122,7 +122,9 @@
         0,
         500,
         278
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "baja-tension",
@@ -141,17 +143,19 @@
         0,
         527,
         281
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "automatizacion",
       "artIndex": 2,
-      "title": "Automatización y PLC",
-      "summary": "Tableros de control, programación de PLC e integración de señales para automatizar instalaciones y procesos.",
-      "description": "Desarrollamos **tableros de automatización con controladores lógicos programables (PLC)**. Integramos sensores y actuadores para el comando de instalaciones y procesos.",
+      "title": "Automatización",
+      "summary": "Tableros de control e integración de señales para automatizar instalaciones y procesos.",
+      "description": "Desarrollamos tableros de automatización. Integramos sensores y actuadores para el comando de instalaciones y procesos.",
       "highlights": [
         "Ingeniería de comando, control y conexionado.",
-        "Programación de PLC e integración de supervisión (SCADA) y gestión de edificios (BMS).",
+        "Integración de supervisión (SCADA) y gestión de edificios (BMS).",
         "Sensores, actuadores e instrumentación de procesos."
       ],
       "consult": "Consultar por automatización",
@@ -164,7 +168,16 @@
       "relatedProjects": [
         "baigorria",
         "efluentes"
-      ]
+      ],
+      "formatting": {
+        "description": [
+          [
+            14,
+            40,
+            1
+          ]
+        ]
+      }
     },
     {
       "id": "ingenieria",
@@ -183,7 +196,9 @@
         280,
         506,
         263
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "puesta-a-tierra",
@@ -202,7 +217,9 @@
         525,
         448,
         270
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "licitaciones",
@@ -221,7 +238,9 @@
         545,
         494,
         256
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "redes-y-fibra",
@@ -241,7 +260,8 @@
         430,
         275
       ],
-      "relatedProjects": []
+      "relatedProjects": [],
+      "formatting": {}
     },
     {
       "id": "seguridad",
@@ -260,7 +280,9 @@
         827,
         520,
         250
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "electromecanica",
@@ -279,7 +301,9 @@
         1075,
         550,
         315
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     },
     {
       "id": "asistencia",
@@ -298,7 +322,9 @@
         1080,
         497,
         315
-      ]
+      ],
+      "formatting": {},
+      "relatedProjects": []
     }
   ]
 }

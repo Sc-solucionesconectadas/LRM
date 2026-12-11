@@ -2,8 +2,14 @@
   "sectors": [
     "Salud",
     "Agua e infraestructura",
-    "Industria",
-    "Institucional"
+    "Industria"
   ],
-  "sectorById": {}
+  "sectorById": {
+    "hospital-privado": "Salud",
+    "baigorria": "Agua e infraestructura",
+    "gamma": "Salud",
+    "reconquista": "Agua e infraestructura",
+    "carga-camiones": "Industria",
+    "efluentes": "Industria"
+  }
 }
