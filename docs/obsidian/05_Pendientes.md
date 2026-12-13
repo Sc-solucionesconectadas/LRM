@@ -5,12 +5,12 @@
 - [x] Presentar ingeniería, ejecución y puesta en marcha en el hero de Servicios sin atribuir PLC a LMR.
 - [x] Retirar las nueve menciones restantes a PLC en Inicio, Empresa, Servicios, Proyectos y Contacto. Conservar las seis referencias existentes.
 - [x] Actualizar la ficha de tableros, su ilustración, los textos internos, los metadatos, la imagen para compartir y las pruebas. La oferta general se limita al alcance eléctrico y de montaje. Las referencias específicas de automatización y BMS se conservan como antecedentes.
-- [ ] Cuando se retome el panel, comparar la ficha `automatizacion` con la versión de LMR antes de volver a publicar contenido desde allí.
+- [x] Verificar la ficha `automatizacion` en la demo y en el panel. La imagen, el título y la categoría coinciden con GitHub.
 
 ## 2026-12-13 · Marcas y equipo
 
-- [x] Incorporar NOTIFIER by Honeywell y Prysmian al carrusel y actualizar los ocho perfiles de Empresa en la versión local.
-- [ ] Al autorizar la publicación, conciliar el equipo con el panel para que sus próximas publicaciones conserven los cambios.
+- [x] Incorporar NOTIFIER by Honeywell y Prysmian al carrusel y actualizar los ocho perfiles de Empresa en la demo.
+- [x] Conciliar el equipo con el panel y comprobar los ocho perfiles antes de la próxima publicación editorial.
 
 ## Corrección21 — 2026-11-18
 

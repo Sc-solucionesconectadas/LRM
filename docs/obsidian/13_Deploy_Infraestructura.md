@@ -1,5 +1,11 @@
 # Publicación e infraestructura
 
+## 2026-12-13 · Actualización de LMR
+
+La versión funcional `7ab4413` de `main` se compiló con `npm run build:demo` y se publicó con `npm run deploy:demo`. Las cinco páginas y los 85 recursos se comprobaron en el dominio de la demo. La cabecera `X-Solution-Revision` coincide con el manifiesto. Se verificaron el filtro, la ficha de tableros y el acceso a Contacto en seis anchos de pantalla. El formulario se mantuvo sin envíos durante las pruebas.
+
+El panel comprueba la versión de GitHub al consultar LMR. Para cambios directos en el repositorio, verificar por separado el despliegue público y el contenido de la demo.
+
 ## 2026-11-18 — Corrección21 de fichas completas
 
 [[21_Fichas_Completas_Demo]]: commit296013bea677ae2f5f7c4382972c43901090fad1, build525ec2cf-c037-4f06-be2c-b89f9dc5cd89 completed/success, versión2c47ae4c-dc7f-467a-8456-0966f8a22a7d. Demo preview ahora incluye ejemplos explícitos de textos/fotos para mostrar toda la ficha igual al local; producción definitiva no los admite.84 recursos correctos y seis dossiers iguales por hash, doce casos responsive de fichas correctos. Noindex, exclusión de material privado y destino institucional conservados; cero envíos/activaciones. Cierre documental en commit posterior sin cambios de interfaz, comprobar su check.
