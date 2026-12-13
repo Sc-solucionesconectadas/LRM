@@ -35,7 +35,7 @@ test('demo preparada de LMR: fichas completas para revisar, noindex y material a
     }
   }
   const projects = await readFile(resolve(demoDirectory, 'referencias/index.html'), 'utf8');
-  assert.equal((projects.match(/data-portfolio-project/g) || []).length, 6);
+  assert.equal((projects.match(/data-portfolio-project/g) || []).length, JSON.parse(projectSource).filter(p=>!p.previewOnly).length);
   const publicProjects=JSON.parse(projectSource).filter(project=>!project.previewOnly);
   const expectedPhotos=publicProjects.reduce((sum,project)=>sum+Math.max(3,project.photos?.length??0),0);
   const missingPhotos=publicProjects.reduce((sum,project)=>sum+Math.max(0,3-(project.photos?.length??0)),0);
