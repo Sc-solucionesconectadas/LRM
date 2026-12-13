@@ -126,7 +126,8 @@
       "formatting": {},
       "relatedProjects": [],
       "image": "panel-dc3be07b34f668e717d6",
-      "imageAlt": "Equipamiento de celdas de media tensión"
+      "imageAlt": "Equipamiento de celdas de media tensión",
+      "illustration": "ilustracion-media-tension"
     },
     {
       "id": "baja-tension",
@@ -147,7 +148,8 @@
         281
       ],
       "formatting": {},
-      "relatedProjects": []
+      "relatedProjects": [],
+      "illustration": "ilustracion-baja-tension"
     },
     {
       "id": "automatizacion",
@@ -255,7 +257,8 @@
         275
       ],
       "relatedProjects": [],
-      "formatting": {}
+      "formatting": {},
+      "illustration": "ilustracion-redes-y-fibra"
     },
     {
       "id": "seguridad",
@@ -276,7 +279,8 @@
         250
       ],
       "formatting": {},
-      "relatedProjects": []
+      "relatedProjects": [],
+      "illustration": "ilustracion-seguridad"
     },
     {
       "id": "electromecanica",
@@ -297,7 +301,8 @@
         315
       ],
       "formatting": {},
-      "relatedProjects": []
+      "relatedProjects": [],
+      "illustration": "ilustracion-electromecanica"
     },
     {
       "id": "asistencia",
