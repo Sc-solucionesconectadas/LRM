@@ -1,5 +1,6 @@
 const svg = content => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${content}</svg>`;
 export const mailIcon = svg('<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>');
+export const phoneIcon = svg('<path d="M6 3h2l2 5-2.5 2.5a15 15 0 0 0 6 6L16 14l5 2v2c0 1.7-1.3 3-3 3A17 17 0 0 1 3 6c0-1.7 1.3-3 3-3Z"/>');
 export const whatsappIcon = svg('<path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.7a8.5 8.5 0 1 1 16.1-4.2Z"/><path d="M8.2 7.3c-.7.4-.9 1.4-.7 2.2.7 2.8 2.6 4.7 5.4 5.6.9.3 1.8.1 2.3-.6l.6-1.1-2.2-1.1-.9.8c-1.4-.6-2.4-1.6-3-2.9l.7-1-1.1-2.2Z"/>');
 export const qualityIcon = svg('<path d="M5 4h14v16H5zM8 9l2 2 5-5M8 16h8"/>');
 

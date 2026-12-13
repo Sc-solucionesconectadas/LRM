@@ -1,5 +1,23 @@
 # UI, UX y diseño
 
+## 2026-12-13 · Tableros de comando y control
+
+La tarjeta y el diálogo de Servicios usan una ilustración de catálogo con texto alternativo. El archivo `apps/lmr/assets/source/tablero-comando.png` se sirve en WebP de 240, 480 y 1000 px. Se muestra completo con `object-fit: contain`. La alternativa de la lámina compartida también es un tablero. El efecto de acercamiento respeta la preferencia de movimiento reducido.
+
+Inicio muestra un ícono de tablero con pulsadores y alinea las etiquetas MT, BT y Control en pantallas de hasta 1180 px. El gráfico para compartir presenta «Ingeniería y ejecución» y el alcance «Energía · Control · Comunicaciones».
+
+**Instrucción de generación de la ilustración** (herramienta integrada ImageGen)
+
+> Ilustración de catálogo industrial para una tarjeta web, render 3D fotorrealista apaisado 2:1, fondo blanco puro con sombra suave. Un único tablero de comando electromecánico para motores, gris claro con detalles azul industrial, visto en tres cuartos levemente desde arriba. A la derecha el gabinete metálico abierto muestra tres contactores con sus relés térmicos, borneras y cableado azul ordenado en canaletas grises. A la izquierda la puerta entreabierta deja ver su frente con pulsadores físicos verdes y rojos y selectores negros. Composición horizontal centrada, equipo entero con márgenes blancos finos, iluminación de estudio, bordes nítidos. Sin pantallas, PLC, módulos digitales, textos, marcas, personas ni otros objetos.
+
+## 2026-12-13 · Portada de Servicios
+
+El título «Ingeniería y ejecución» destaca la ejecución en celeste. El texto presenta las instalaciones eléctricas, el control y las comunicaciones. El título y el párrafo equilibran sus líneas con CSS. Los tres rótulos inferiores usan la separación de la lista, sin el margen adicional de los elementos consecutivos. Se conservan las acciones para ver especialidades y consultar un proyecto.
+
+## 2026-12-13 · Inicio y Empresa
+
+Las flechas del carrusel disponen de espacio lateral en celulares. La grilla del equipo muestra cuatro columnas desde 1280 px, dos en tamaños intermedios y una hasta 760 px. Las tarjetas sin retrato usan iniciales. Cada integrante muestra solo sus medios de contacto disponibles. El teléfono usa un enlace de llamada cuando falta un WhatsApp explícito. Los correos largos permiten un salto antes de la arroba.
+
 ## Corrección21 de fichas públicas — 2026-11-18
 
 La demo debe mostrar también los apartados pendientes y tres fotos de posición en cada popup, como el local. Se corrigió el flag del artefacto sin alterar diseño ni datos reales. Cinco apartados, galería manual y controles presentes en las seis fichas; comparación de HTML normalizado por hash6/6 y doce casos1440/390 sin desbordes. [[21_Fichas_Completas_Demo]]. Ejemplos explícitos solo para demo/revisión; producción definitiva sin ejemplos.

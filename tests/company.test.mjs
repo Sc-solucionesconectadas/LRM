@@ -31,7 +31,10 @@ test('los contactos individuales se conservan como enlaces nativos sin inferir c
   assert.match(html, /aria-label="WhatsApp de Persona &lt;test&gt;"/);
   assert.match(html, /rel="noopener noreferrer"/);
   assert.ok(html.includes(person.phone) && html.includes(person.email));
-  assert.equal(companyContactLinks({name:'Otra persona',phone:'+54 341 0000000'}),'');
+  const call = companyContactLinks({name:'Otra persona',phone:'+54 341 0000000'});
+  assert.match(call, /href="tel:\+543410000000"/);
+  assert.doesNotMatch(call, /wa\.me|mailto:/);
+  assert.equal(companyContactLinks({name:'Sin contacto'}), '');
 });
 
 test('las iniciales decorativas no ocultan al lector de pantalla los contactos del retrato', () => {

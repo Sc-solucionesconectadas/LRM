@@ -11,30 +11,61 @@
       "formatting": {}
     },
     {
-      "name": "Pablo Rodriguez",
-      "role": "Supervisor de ventas técnicas",
-      "initials": "PR",
-      "photo": null,
-      "phone": "+54 341 3911866",
-      "whatsapp": "5493413911866",
-      "email": "prodriguez@solution.com.ar",
-      "formatting": {}
-    },
-    {
       "name": "Carlos Langone",
-      "role": "Supervisor / Técnico en obra",
+      "role": "Gerente comercial",
       "initials": "CL",
       "photo": null,
       "phone": "+54 341 6636400",
       "whatsapp": "5493416636400",
       "email": "carlosl@solution.com.ar",
       "formatting": {}
+    },
+    {
+      "name": "Jorge Balbuena",
+      "role": "Gerente de ingeniería",
+      "initials": "JB",
+      "photo": null,
+      "phone": "+54 341 6374468",
+      "email": "ingenieria@solution.com.ar"
+    },
+    {
+      "name": "Cesar Zurbaran de Arana",
+      "role": "Coordinador de obra",
+      "initials": "CZ",
+      "photo": null,
+      "email": "cesarz@solution.com.ar"
+    },
+    {
+      "name": "Daniela Raffaele",
+      "role": "Ventas",
+      "initials": "DR",
+      "photo": null,
+      "email": "danielar@solution.com.ar"
+    },
+    {
+      "name": "Lourdes Maradona",
+      "role": "Administración",
+      "initials": "LM",
+      "photo": null,
+      "email": "lourdesmaradona@solution.com.ar"
+    },
+    {
+      "name": "Horacio Gauna",
+      "role": "Supervisor de personal",
+      "initials": "HG",
+      "photo": null
+    },
+    {
+      "name": "Eduardo Sandoval",
+      "role": "Coordinador de obra",
+      "initials": "ES",
+      "photo": null
     }
   ],
-  "source": "Equipo publicado en Empresa de la web oficial, relevado el 27/10/2026. Confirmar vigencia antes de publicación.",
+  "source": "Equipo actualizado con los cargos y contactos informados por LMR el 13/12/2026.",
   "contactSource": {
     "url": "https://lmr.solution.com.ar/empresa/",
     "checkedAt": "2026-10-30",
-    "note": "Teléfonos y enlaces WhatsApp/mailto contrastados por tarjeta team-item de cada integrante. Relevamiento de datos publicados; no se enviaron mensajes ni se verificó recepción."
+    "note": "La web original es la fuente de los contactos de Julián Maradona y Carlos Langone."
   }
 }

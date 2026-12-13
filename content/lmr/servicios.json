@@ -24,7 +24,7 @@
     "summary": "Distribución de energía, tableros y alimentación de equipos. Ingeniería, montaje y puesta en servicio según el alcance de cada obra.",
     "details": [
       "Instalaciones de baja tensión, distribución de energía y alimentación de equipos específicos.",
-      "Tableros generales de baja tensión (TGBT), seccionales, de distribución, fuerza motriz, comando, protección y automatización.",
+      "Tableros generales de baja tensión (TGBT), seccionales, de distribución, fuerza motriz, comando y protección.",
       "Centros de control de motores (CCM), tableros compartimentados, de transferencia automática y de corrección del factor de potencia.",
       "Iluminación normal y de emergencia; circuitos de tomacorrientes.",
       "Dimensionamiento de conductores, canalizaciones, bandejas portacables y protecciones eléctricas.",
@@ -36,25 +36,25 @@
   },
   {
     "id": "automatizacion",
-    "short": "Automatización",
-    "title": "Automatización",
-    "category": "Automatización y control",
-    "summary": "Tableros de control e integración de señales para automatizar instalaciones y procesos.",
+    "short": "Tableros de comando y control",
+    "title": "Tableros de comando y control",
+    "category": "Comando y control",
+    "summary": "Armado y conexionado de tableros para accionar y proteger motores, bombas y otros equipos.",
     "details": [
-      "Ingeniería de tableros de comando y automatización; sistemas de control basados en PLC.",
-      "Diagramas de fuerza, comando y señalización; esquemas eléctricos de control y conexionado.",
-      "Integración de sensores, actuadores y señales de campo.",
-      "Comando y protección de motores y bombas; automatización de instalaciones y procesos.",
-      "Alimentación eléctrica y coordinación de sistemas auxiliares de control.",
-      "Programación de PLC Siemens, Schneider y Allen-Bradley; desarrollo e integración de sistemas SCADA y BMS.",
-      "Ingeniería básica y de detalle de instrumentación, buses de campo, especificaciones y descripciones funcionales de procesos.",
-      "Servicios de instrumentación, puesta a punto y calibración de instrumentos de proceso: caudal, presión, temperatura y análisis de líquidos, según la necesidad y el alcance del trabajo."
+      "Ingeniería eléctrica de tableros de comando y control.",
+      "Planos de conexionado y diagramas de fuerza, comando y señalización.",
+      "Armado y montaje de tableros en obra.",
+      "Cableado e identificación de conductores y borneras.",
+      "Conexionado de sensores y actuadores de campo.",
+      "Comando y protección de motores y bombas.",
+      "Alimentación eléctrica de los circuitos auxiliares de control.",
+      "Verificación de conexiones, pruebas de funcionamiento y puesta en servicio según el alcance contratado."
     ],
     "formatting": {
       "description": [
         [
-          14,
-          40,
+          37,
+          58,
           1
         ]
       ]
@@ -69,9 +69,9 @@
     "details": [
       "Desarrollo de ingeniería eléctrica para obras industriales, comerciales, institucionales y de infraestructura.",
       "Planos de instalaciones eléctricas y corrientes débiles: iluminación, tomacorrientes, fuerza motriz, canalizaciones y tendidos de conductores.",
-      "Esquemas unifilares y multifilares; diagramas de comando, control y fuerza; planos de tableros generales, seccionales, de distribución y automatización.",
+      "Esquemas unifilares y multifilares, diagramas de comando, control y fuerza, y planos de tableros generales, seccionales y de distribución.",
       "Arquitectura de tableros, disposición de componentes y conexionado.",
-      "Ingeniería de automatización con PLC, diagramas de entradas y salidas (I/O) y documentación de control.",
+      "Planos de borneras, identificación de conductores y documentación de circuitos de mando y señalización.",
       "Cálculo y diseño de puesta a tierra, mallas y evaluación de tensiones de paso y contacto, según el proyecto; protección contra descargas atmosféricas y pararrayos.",
       "Planos topográficos y documentación gráfica vinculados con instalaciones e infraestructura.",
       "Especificaciones técnicas, memorias descriptivas, memorias de cálculo y documentación ejecutiva.",

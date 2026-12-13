@@ -20,7 +20,7 @@ export function layout(ctx, page, body) {
   const { href, site } = ctx;
   const c = ctx.copy.common;
   const canonical = ctx.publicBaseUrl + page.slug;
-  const publicMeta = ctx.mode === 'production' ? `<link rel="canonical" href="${e(canonical)}"><meta property="og:url" content="${e(canonical)}"><meta property="og:image" content="${e(ctx.publicBaseUrl)}assets/compartir-lmr.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="LMR · Ingeniería y obras eléctricas en media y baja tensión"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">${jsonScript(structuredData(ctx, page))}</script>` : '';
+  const publicMeta = ctx.mode === 'production' ? `<link rel="canonical" href="${e(canonical)}"><meta property="og:url" content="${e(canonical)}"><meta property="og:image" content="${e(ctx.publicBaseUrl)}assets/compartir-lmr.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="LMR · Ingeniería y ejecución en energía, control y comunicaciones"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">${jsonScript(structuredData(ctx, page))}</script>` : '';
   return `<!doctype html>
 <html lang="es-AR">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">

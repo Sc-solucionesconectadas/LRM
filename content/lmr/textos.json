@@ -2,15 +2,15 @@
   "pages": {
     "inicio": {
       "title": "Obras eléctricas de media y baja tensión en Rosario | LMR",
-      "description": "Ingeniería y obras eléctricas en Rosario. Instalación de celdas de media tensión, tableros de baja tensión, automatización PLC, redes y fibra óptica."
+      "description": "Ingeniería y ejecución de obras en Rosario. Instalación de celdas de media tensión, tableros de potencia y control, redes de datos y fibra óptica."
     },
     "empresa/": {
-      "title": "Empresa LMR | Ingeniería eléctrica y automatización en Rosario",
-      "description": "Conocé LMR: ingeniería, instalaciones eléctricas de media y baja tensión, tableros y automatización con PLC para obras y proyectos."
+      "title": "Empresa LMR | Ingeniería y montaje en Rosario",
+      "description": "Conocé al equipo de LMR y su experiencia en instalaciones de media y baja tensión, tableros de comando y redes de comunicaciones."
     },
     "servicios/": {
-      "title": "Servicios eléctricos, tableros, PLC y fibra óptica | LMR",
-      "description": "Ingeniería y ejecución de obras MT/BT, instalación de celdas, tableros eléctricos, automatización PLC, puesta a tierra y certificación de enlaces de datos."
+      "title": "Servicios de ingeniería y ejecución de proyectos | LMR",
+      "description": "Del plano a la puesta en marcha. Instalaciones de media y baja tensión, montaje de tableros de comando, puesta a tierra y certificación de redes y fibra óptica."
     },
     "referencias/": {
       "title": "Proyectos de ingeniería, automatización e instalaciones | LMR",
@@ -18,12 +18,12 @@
     },
     "contacto/": {
       "title": "Contacto para obras eléctricas e ingeniería en Rosario | LMR",
-      "description": "Consultá a LMR por ingeniería, obras eléctricas y automatización. Castellanos 317, Rosario. Contacto por teléfono, correo y WhatsApp."
+      "description": "Consultá a LMR por instalaciones eléctricas, tableros de comando y redes de datos. Estamos en Castellanos 317, Rosario. Teléfono, correo y WhatsApp."
     }
   },
   "common": {
     "location": "Rosario, Argentina",
-    "tagline": "Ingeniería · Obras eléctricas · Automatización",
+    "tagline": "Ingeniería · Montaje · Puesta en marcha",
     "skip": "Saltar al contenido",
     "navigation": "Navegación principal",
     "menu": "Menú",
@@ -31,7 +31,7 @@
     "servicesCta": "Conocé nuestras áreas de trabajo",
     "projectsCta": "Ver todos los proyectos",
     "contactTitle": "Hablemos de tu próxima obra.",
-    "contactText": "Contanos sobre tu proyecto de **instalaciones eléctricas o automatización**. Compartí su ubicación y las tareas que necesitás.",
+    "contactText": "Contanos qué necesitás para tu obra de **electricidad, control o comunicaciones** y dónde se va a realizar.",
     "brandsTitle": "Marcas con las que trabajamos",
     "brandsText": "Tecnología que integramos a cada proyecto.",
     "previous": "Anterior",
@@ -50,7 +50,7 @@
   },
   "home": {
     "title": "Obras eléctricas en **media y baja tensión.**",
-    "intro": "Desarrollamos **ingeniería eléctrica** e instalamos celdas de media tensión, tableros y **automatización con PLC**. Sumamos redes de datos y fibra óptica a los proyectos que lo requieren.",
+    "intro": "Desarrollamos la **ingeniería eléctrica**, instalamos celdas y montamos **tableros de potencia y control**. También tendemos y certificamos redes de datos y fibra óptica.",
     "primaryCta": "Consultar un proyecto",
     "secondaryCta": "Conocer los servicios",
     "note": "Obras industriales, comerciales y de infraestructura.",
@@ -67,24 +67,24 @@
         "service": "baja-tension"
       },
       {
-        "tag": "PLC",
-        "label": "Automatización y control",
+        "tag": "Control",
+        "label": "Tableros de comando",
         "service": "automatizacion"
       }
     ],
     "disciplines": [
       "Ingeniería eléctrica",
       "Montaje e instalaciones",
-      "Automatización y control",
+      "Comando y control",
       "Redes y comunicaciones"
     ],
     "servicesTitle": "La ingeniería que tu obra necesita.\nLa capacidad para ejecutarla.",
-    "servicesIntro": "Ingeniería, celdas de media tensión, tableros y PLC. **Documentación técnica e instalación** con las tareas definidas para cada proyecto.",
+    "servicesIntro": "Preparamos los planos y la documentación técnica. En obra nos ocupamos del **montaje, el conexionado y la puesta en marcha** de las instalaciones.",
     "workAlt": "Técnico trabajando en una instalación de tableros eléctricos",
     "workTitle": "Del plano a la instalación.",
     "workText": "Coordinamos **ingeniería y trabajo en obra** para integrar energía, control y comunicaciones.",
     "networkTitle": "Conectamos **energía, datos y procesos.**",
-    "networkIntro": "Integramos instalaciones eléctricas, automatización y comunicaciones. En redes y fibra óptica, sumamos **instalación, medición y certificación de enlaces**, con informes técnicos.",
+    "networkIntro": "Conectamos los tableros y equipos de tu instalación con la red de datos. **Instalamos, medimos y certificamos enlaces** de cobre y fibra óptica, con informes técnicos.",
     "networkCta": "Explorar redes y fibra óptica",
     "integrationLabel": "Integración de especialidades de LMR",
     "hub": "LMR",
@@ -100,7 +100,7 @@
       {
         "id": "control",
         "title": "Control",
-        "detail": "Tableros y PLC",
+        "detail": "Tableros de comando",
         "target": "automatizacion",
         "icon": "control"
       },
@@ -130,8 +130,8 @@
         "icon": "power"
       },
       {
-        "title": "Automatización y control",
-        "text": "Tableros, PLC e integración de señales.",
+        "title": "Comando y control",
+        "text": "Tableros y conexión de sensores y actuadores.",
         "target": "automatizacion",
         "icon": "control"
       },
@@ -145,10 +145,10 @@
   },
   "company": {
     "title": "Somos LMR.\n**Ingeniería que se hace**\n**en equipo.**",
-    "intro": "Ingeniería eléctrica, instalaciones y automatización para cada proyecto.",
+    "intro": "Ingeniería y ejecución de instalaciones eléctricas, de control y de comunicaciones.",
     "identityTitle": "Criterio técnico.\nTrabajo en obra.",
-    "identityText": "Somos una empresa de **ingeniería y obra**. Integramos instalaciones eléctricas y automatización para resolver las necesidades técnicas de cada proyecto.",
-    "identityDetail": "Trabajamos en **media y baja tensión**: ingeniería eléctrica, instalación de celdas, tendido de cables, tableros de potencia y **tableros de automatización con PLC**.",
+    "identityText": "Somos una empresa de **ingeniería y montaje**. Nuestro equipo se ocupa de los proyectos desde los primeros planos hasta la puesta en marcha de las instalaciones.",
+    "identityDetail": "Trabajamos en **media y baja tensión**. Instalamos celdas, tendemos cables y montamos **tableros de potencia, comando y control**.",
     "heroDetail": "Trabajamos junto a **constructoras, contratistas y comitentes** para coordinar las especialidades y ejecutar el alcance acordado en cada proyecto.",
     "secondaryCta": "Conocer nuestros servicios",
     "imageAlt": "Equipamiento e instalaciones en una planta industrial",
@@ -172,7 +172,7 @@
       }
     ],
     "teamTitle": "Personas detrás\nde la empresa.",
-    "teamIntro": "Referentes para acompañar la definición técnica y el trabajo en obra.",
+    "teamIntro": "Conocé a quienes trabajan en ingeniería, coordinación de obra, ventas y administración.",
     "experienceTitle": "Experiencia en\nsalud, agua e industria.",
     "experienceText": "La experiencia de LMR incluye **control de instalaciones en salud, automatización para agua e infraestructura y procesos industriales**. Estas referencias muestran trabajos concretos de nuestro equipo.",
     "experienceCta": "Ver todos los proyectos",
@@ -205,11 +205,12 @@
     ],
     "experienceCaseCta": "Ver proyecto",
     "contactWhatsapp": "WhatsApp de",
+    "contactPhone": "Llamar a",
     "contactEmail": "Escribir a"
   },
   "services": {
-    "title": "Ingeniería y **obras eléctricas.**",
-    "intro": "De las instalaciones de **media y baja tensión** al control con **PLC** y las redes de datos. Conocé nuestras especialidades y conversemos sobre lo que necesita tu obra.",
+    "title": "Ingeniería y **ejecución.**",
+    "intro": "Llevamos tu proyecto del **plano a la puesta en marcha**. Diseñamos y montamos instalaciones eléctricas, sistemas de control y redes de comunicaciones.",
     "index": "Elegí un área de trabajo",
     "indexLabel": "Índice de servicios",
     "shortcuts": [
@@ -223,7 +224,7 @@
       ],
       [
         "automatizacion",
-        "PLC"
+        "Tableros de comando"
       ]
     ],
     "advice": "¿Por dónde empezar?",
@@ -254,14 +255,15 @@
     "all": "Todas",
     "closeSheet": "Cerrar ficha del servicio",
     "returnToCatalog": "Seguir explorando servicios",
+    "guidanceLabel": "Energía, control y comunicaciones",
     "guidanceTitle": "¿Tu obra integra\n**varias especialidades?**",
-    "guidanceText": "Coordinamos **energía, control y comunicaciones** para definir los trabajos que necesita tu proyecto, desde la ingeniería hasta la ejecución.",
+    "guidanceText": "Contanos qué equipos necesitás conectar. Podemos coordinar el **montaje de tableros, el cableado y las redes de datos** desde los planos hasta la puesta en marcha.",
     "guidanceCta": "Conversemos sobre tu obra",
     "relatedProjects": "Proyectos relacionados",
     "exploreCta": "Ver especialidades",
     "heroCapabilities": [
       "Media y baja tensión",
-      "Tableros y automatización",
+      "Tableros de potencia y control",
       "Redes y comunicaciones"
     ]
   },
@@ -281,7 +283,7 @@
     "workLabel": "Trabajo realizado",
     "consult": "Consultar una obra similar",
     "electricalTitle": "Tu próxima obra eléctrica\npuede empezar acá.",
-    "electricalText": "**Media y baja tensión, celdas, tableros y PLC.** Contanos el desafío y el alcance que necesitás.",
+    "electricalText": "Consultanos por **instalaciones de media y baja tensión, celdas y tableros de comando**.",
     "electricalCta": "Conocer los servicios eléctricos",
     "inProgress": "Proyecto en ejecución",
     "inProgressLabel": "Alcance en ejecución",
@@ -302,7 +304,7 @@
     "closeSheet": "Cerrar ficha del proyecto",
     "returnToProjects": "Volver a los proyectos",
     "closeTitle": "Tu próxima obra,\n**con alcance definido.**",
-    "closeText": "**Media y baja tensión, celdas, tableros y PLC.** Conversemos sobre la ingeniería y los trabajos que necesita tu proyecto.",
+    "closeText": "¿Necesitás ampliar una instalación eléctrica, montar un tablero de comando o conectar equipos a la red? Definamos juntos **qué trabajos requiere tu proyecto**.",
     "heroLabel": "Proyectos LMR",
     "exploreCta": "Explorar los proyectos",
     "clientLabel": "Cliente",
@@ -341,7 +343,7 @@
   "contact": {
     "eyebrow": "Contacto LMR",
     "title": "Hablemos de\n**tu próxima obra.**",
-    "intro": "Una instalación nueva, una ampliación o una necesidad de automatización. Contanos **qué necesitás resolver** y empecemos por ahí.",
+    "intro": "¿Estás por iniciar una obra, ampliar una instalación o renovar un tablero? Contanos **qué necesitás resolver**.",
     "heroCta": "Escribir mi consulta",
     "locationCta": "Ver ubicación",
     "directTitle": "El primer paso es\nconversar.",
@@ -395,7 +397,7 @@
       },
       {
         "question": "¿Por qué servicios puedo consultar?",
-        "answer": "Por **ingeniería y obras eléctricas en media y baja tensión**, celdas, tableros y automatización con PLC. También por redes de datos, fibra óptica, cableado estructurado y sistemas de control y seguridad."
+        "answer": "Podés consultarnos por **ingeniería y obras eléctricas en media y baja tensión**, instalación de celdas, montaje y conexionado de tableros de comando. También trabajamos en redes de datos, fibra óptica, cableado estructurado y sistemas de seguridad."
       },
       {
         "question": "¿Puedo consultar por una obra nueva o una licitación?",

@@ -12,8 +12,8 @@
     },
     {
       "id": "automatizacion-control",
-      "title": "Automatización y control",
-      "description": "Tableros, PLC e integración de procesos.",
+      "title": "Comando y control",
+      "description": "Montaje de tableros y conexionado de equipos en obra.",
       "services": [
         "automatizacion"
       ]
@@ -150,20 +150,22 @@
     {
       "id": "automatizacion",
       "artIndex": 2,
-      "title": "Automatización",
-      "summary": "Tableros de control e integración de señales para automatizar instalaciones y procesos.",
-      "description": "Desarrollamos tableros de automatización. Integramos sensores y actuadores para el comando de instalaciones y procesos.",
+      "image": "tablero-comando",
+      "imageAlt": "Tablero de comando abierto con pulsadores, selectores, contactores y borneras cableadas",
+      "title": "Tableros de comando y control",
+      "summary": "Armado y conexionado de tableros para accionar y proteger motores, bombas y otros equipos.",
+      "description": "Montamos el tablero y conectamos los sensores y actuadores en obra. Antes de la puesta en marcha, verificamos las señales y probamos los circuitos de mando.",
       "highlights": [
-        "Ingeniería de comando, control y conexionado.",
-        "Integración de supervisión (SCADA) y gestión de edificios (BMS).",
-        "Sensores, actuadores e instrumentación de procesos."
+        "Diseño de circuitos de fuerza, comando y señalización.",
+        "Cableado, identificación de conductores y conexión de borneras.",
+        "Comando y protección de motores y bombas."
       ],
-      "consult": "Consultar por automatización",
+      "consult": "Consultar por tableros",
       "artFrame": [
-        36,
-        280,
-        498,
-        246
+        583,
+        0,
+        527,
+        281
       ],
       "relatedProjects": [
         "baigorria",
@@ -172,8 +174,8 @@
       "formatting": {
         "description": [
           [
-            14,
-            40,
+            37,
+            58,
             1
           ]
         ]

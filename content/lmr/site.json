@@ -5,7 +5,6 @@
   "contactEndpoint": "https://formsubmit.co/ajax/infolmr@solution.com.ar",
   "phones": [
     "+54 341 6938211",
-    "+54 341 3911866",
     "+54 341 6636400"
   ],
   "whatsapp": "5493416938211",
@@ -16,7 +15,7 @@
     "postalCode": "2000",
     "country": "AR"
   },
-  "intro": "Ingeniería, instalaciones eléctricas y automatización para obras industriales, comerciales, institucionales y de infraestructura.",
+  "intro": "Ingeniería y ejecución de instalaciones eléctricas, sistemas de control y redes de comunicaciones para la industria, el comercio y la infraestructura.",
   "pages": [
     {
       "slug": "",
@@ -63,6 +62,14 @@
     {
       "name": "Commax",
       "image": "MAR-Commax.jpg"
+    },
+    {
+      "name": "NOTIFIER by Honeywell",
+      "image": "MAR-Notifier.png"
+    },
+    {
+      "name": "Prysmian",
+      "image": "MAR-Prysmian.jpg"
     }
   ],
   "credits": [

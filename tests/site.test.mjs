@@ -26,6 +26,7 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
     const html = await read(resolve(outDir, 'lmr', slug, 'index.html'));
     assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
     assert.match(html, /<html lang="es-AR"/);
+    assert.doesNotMatch(html, /\bPLCs?\b/i, 'LMR presenta el montaje y conexionado de tableros');
     assert.match(html, /name="robots" content="noindex, nofollow"/);
     assert.doesNotMatch(html, /rel="canonical"/);
     assert.doesNotMatch(html, /presion\.png|temperatura\.png|caudal\.png|productos\//);
@@ -46,7 +47,11 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   assert.equal((services.match(/data-service-card\b/g) || []).length, 10);
   assert.equal((services.match(/service-card--primary/g) || []).length, 3);
   assert.equal((services.match(/class="service-card-details"/g) || []).length, 10);
-  assert.equal((services.match(/class="service-art"/g) || []).length, 10);
+  assert.equal((services.match(/class="service-art(?: service-art--photo)?"/g) || []).length, 10);
+  const controlCard = services.match(/<article [^>]*id="automatizacion"[^>]*>[\s\S]*?<\/article>/)?.[0] ?? '';
+  assert.match(controlCard, /assets\/tablero-comando-\d+\.webp/);
+  assert.match(controlCard, /<strong>sensores y actuadores<\/strong>/);
+  assert.match(controlCard, /href="\/lmr\/contacto\/\?servicio=automatizacion"/);
   assert.match(services, /Elegí una especialidad/);
   assert.equal((services.match(/data-service-filter=/g) || []).length, 5);
   assert.equal((services.match(/<dialog\b/g) || []).length, 1);
@@ -56,9 +61,10 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   assert.equal((services.match(/class="service-faq"/g) || []).length, 4);
   assert.match(services, /Preguntas antes de empezar/);
   const sourceServices = JSON.parse(await read(resolve(root, 'content/lmr/servicios.json')));
-  // The user approved brief public sheets. All 76 source points remain internal.
+  // Las fichas públicas resumen los puntos de los servicios.
   assert.equal(sourceServices.flatMap(service => service.details).length, 76);
   const serviceUi = JSON.parse(await read(resolve(root, 'content/lmr/servicios-ui.json')));
+  assert.doesNotMatch(JSON.stringify([sourceServices, serviceUi]), /\b(?:PLCs?|SCADA)\b|calibración de instrumentos/i);
   for (const service of sourceServices) {
     assert.ok(services.includes(`id="${service.id}"`) && services.includes(`?servicio=${service.id}`), `Ficha y consulta: ${service.id}`);
     const card = serviceUi.cards.find(card => card.id === service.id);
@@ -66,7 +72,12 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
     for (const line of card.highlights) assert.ok(services.includes(escapeHtml(line)), `Resumen publicado: ${service.id}`);
   }
   assert.doesNotMatch(services, /Evaluación de resistividad del terreno y parámetros eléctricos/);
-  for (const word of ['OTDR', 'media tensión', 'baja tensión', 'PLC', 'celdas', 'licitaciones']) assert.ok(services.includes(word), word);
+  for (const word of ['OTDR', 'media tensión', 'baja tensión', 'celdas', 'licitaciones']) assert.ok(services.includes(word), word);
+  const servicesHero = services.match(/<section class="services-hero"[^>]*>[\s\S]*?<\/section>/)?.[0] ?? '';
+  const heroTitle = servicesHero.match(/<h1[^>]*>(.*?)<\/h1>/)?.[1].replace(/<[^>]*>/g, '');
+  assert.equal(heroTitle, 'Ingeniería y ejecución.');
+  assert.match(servicesHero, /sistemas de control y redes de comunicaciones/);
+  assert.match(servicesHero, /puesta en marcha/);
   const projects = await read(resolve(outDir, 'lmr/referencias/index.html'));
   const expectedProjects = JSON.parse(await read(resolve(root, 'content/lmr/proyectos.json')));
   assert.equal((projects.match(/data-portfolio-project/g) || []).length, expectedProjects.length);
@@ -88,6 +99,9 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   assert.equal((home.match(/class="project-card"/g) || []).length, expectedProjects.length);
   assert.match(home, /data-carousel="projects"/);
   assert.match(home, /data-carousel="brands"/);
+  const { brands } = JSON.parse(await read(resolve(root, 'content/lmr/site.json')));
+  assert.equal((home.match(/class="brand-item"/g) || []).length, brands.length);
+  for (const brand of brands) assert.ok(home.includes(`alt="${escapeHtml(brand.name)}"`));
   assert.match(home, /integration-map/);
   assert.equal((home.match(/class="discipline-card"/g) || []).length, 4);
   assert.match(home, /<figcaption>[\s\S]*?class="button work-cta"/);
@@ -109,7 +123,6 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   assert.match(company, /empresa-panorama-\d+\.webp/);
   assert.match(company, /fetchpriority="high" loading="eager"/);
   assert.equal((company.match(/data-company-step/g) || []).length, 3);
-  assert.equal((company.match(/data-company-person/g) || []).length, 3);
   assert.match(company, /data-method-track/);
   assert.match(company, /id="experiencia" data-company-chapter/);
   assert.match(company, /assets\/company.css/);
@@ -117,14 +130,21 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   assert.doesNotMatch(company, /assets\/home.css|assets\/home-motion.js|company-hero-copy|company-principles-grid|company-team-grid|class="contact-band"/);
   assert.doesNotMatch(home + services, /assets\/company.css|assets\/company.js/);
   const team = JSON.parse(await read(resolve(root, 'content/lmr/empresa.json'))).team;
-  for (const person of team) {
-    assert.ok(company.includes(escapeHtml(person.name)) && company.includes(escapeHtml(person.role)));
-    assert.ok(company.includes(escapeHtml(person.email)) && company.includes(escapeHtml(person.phone)));
-    assert.equal((company.match(new RegExp(`href="https://wa.me/${person.whatsapp}"`,'g'))||[]).length,2);
-    assert.equal(company.split(`href="mailto:${person.email}"`).length-1,2);
+  const cards = company.match(/<article class="company-person" data-company-person[\s\S]*?<\/article>/g) || [];
+  assert.equal(cards.length, team.length);
+  for (const [index, person] of team.entries()) {
+    const card = cards[index];
+    assert.ok(card.includes(escapeHtml(person.name)) && card.includes(escapeHtml(person.role)));
+    const links = [];
+    if (person.whatsapp) links.push(`https://wa.me/${person.whatsapp}`);
+    else if (person.phone) links.push(`tel:${person.phone.replace(/\s/g, '')}`);
+    if (person.email) links.push(`mailto:${person.email}`);
+    if (person.phone) assert.ok(card.includes(escapeHtml(person.phone)));
+    if (person.email) assert.ok(card.includes(escapeHtml(person.email)));
+    assert.deepEqual([...card.matchAll(/href="([^"]+)"/g)].map(match => match[1]), [...links, ...links]);
+    assert.equal(card.includes('class="company-person-actions"'), links.length > 0);
+    assert.equal(card.includes('class="company-person-contacts"'), links.length > 0);
   }
-  assert.equal((company.match(/class="company-person-actions"/g)||[]).length,3);
-  assert.equal((company.match(/class="company-person-contacts"/g)||[]).length,3);
   assert.equal((company.match(/data-company-illustration=/g)||[]).length,3);
   assert.doesNotMatch(company, /company-contact-symbol|company-chapter-number/);
   const contact = await read(resolve(outDir,'lmr/contacto/index.html'));
@@ -149,7 +169,7 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   }
   assert.match(company, /class="company-participation"/);
   assert.match(company, /class="company-objectives"/);
-  for (const term of ['media y baja tensión', 'PLC', 'necesidades, planos', 'provisiones', 'registros, verificaciones', 'alcance de cada contratación']) assert.ok(company.includes(term), `Capacidad y alcance conservados: ${term}`);
+  for (const term of ['media y baja tensión', 'tableros de potencia, comando y control', 'necesidades, planos', 'provisiones', 'registros, verificaciones', 'alcance de cada contratación']) assert.ok(company.includes(term), `Capacidad y alcance conservados: ${term}`);
   assert.match(await read(resolve(outDir, 'robots.txt')), /Disallow: \//);
 });
 test('produce canonical, sitemap y schema solo con dominio explícito; admite raíz y prefijo Pages', async () => {
@@ -172,7 +192,8 @@ test('produce canonical, sitemap y schema solo con dominio explícito; admite ra
   assert.match(html, /href="\/solution-group\/lmr\/empresa\/"/);
   assert.ok((await read(resolve(outDir, 'lmr/sitemap.xml'))).includes(`${base}referencias/`));
   const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
-  assert.ok(schema['@graph'].some(x => x['@type'] === 'Service'));
+  assert.ok(schema['@graph'].some(x => x['@type'] === 'Service' && x.name === 'Tableros de comando y control'));
+  assert.doesNotMatch(JSON.stringify(schema), /\bPLCs?\b/i);
   assert.doesNotMatch(JSON.stringify(schema), /aggregateRating|openingHours|geo"/);
   const rootOut = resolve(root, '.qa/test-root');
   await build({ outDir: rootOut, sitePath: '/' });

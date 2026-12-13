@@ -1,5 +1,13 @@
 # Contexto de LMR
 
+## 2026-12-13 · Oferta de servicios
+
+LMR presenta ingeniería, montaje, conexionado y puesta en marcha. La especialidad «Tableros de comando y control» conserva los identificadores de enlace y consulta anteriores. Se mantienen los trabajos de automatización de la cartera histórica. La demo se genera desde `main` de `Sc-solucionesconectadas/LRM`. Ver [[05_Pendientes]] y [[10_UI_UX_Diseno]].
+
+## 2026-12-13 · Marcas y equipo
+
+La revisión parte de la publicación editorial `040ccc3`. Inicio tiene ocho marcas y Empresa presenta ocho integrantes con canales de contacto opcionales. Ver [[03_Bitacora_Desarrollo]] y [[10_UI_UX_Diseno]]. El panel debe conciliar la fuente de GitHub antes de preparar otra publicación.
+
 ## Integración editorial22 — 18/11/2026
 
 [[22_Integracion_Editorial_Cloud]] prepara descarga de medios aprobados/verificación de versión; sin inventario conserva demo actual.39 tests/check/build correctos. App/secretos y prueba CI del panel pendientes; sin publicación de borradores o correos.

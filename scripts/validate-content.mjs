@@ -57,9 +57,9 @@ assert.ok(copy.contact.otherService && copy.contact.unavailable && copy.contact.
 const company = await load('empresa');
 for (const person of company.team) {
   assert.ok(person.name && person.role && person.initials, 'Cada persona necesita nombre, cargo e iniciales.');
-  assert.match(person.email, /^[^\s@?]+@[^\s@?]+\.[^\s@?]+$/, 'Correo individual válido.');
-  assert.match(person.phone, /^\+54[\d\s]+$/, 'Teléfono visible con código de país.');
-  assert.match(person.whatsapp, /^\d{10,15}$/, 'WhatsApp publicado en formato internacional sin separadores.');
+  if (person.email) assert.match(person.email, /^[^\s@?]+@[^\s@?]+\.[^\s@?]+$/, 'Correo individual válido.');
+  if (person.phone) assert.match(person.phone, /^\+54[\d\s]+$/, 'Teléfono visible con código de país.');
+  if (person.whatsapp) assert.match(person.whatsapp, /^\d{10,15}$/, 'WhatsApp publicado en formato internacional sin separadores.');
   if (person.photo !== null && person.photo !== undefined) {
     assert.match(person.photo.image, /^[a-z0-9-]+$/, 'Usar una clave local de imagen, sin rutas ni URLs.');
     assert.ok(typeof person.photo.alt === 'string' && person.photo.alt.trim(), 'La fotografía necesita texto alternativo.');
@@ -79,4 +79,4 @@ for (const p of site.pages) {
   assert.ok(seo?.title && seo?.description);
 }
 for (const credit of site.credits) assert.match(credit.url, /^https:\/\//);
-console.log(`Contenido válido: 5 páginas, 10 servicios, ${projects.length} referencias (${projects.filter(p => p.previewOnly).length} solo preview) y 6 marcas.`);
+console.log(`Contenido válido: ${site.pages.length} páginas, ${services.length} servicios, ${projects.length} referencias (${projects.filter(p => p.previewOnly).length} solo preview), ${company.team.length} integrantes y ${site.brands.length} marcas.`);

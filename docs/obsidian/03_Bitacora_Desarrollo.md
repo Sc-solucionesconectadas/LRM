@@ -1,5 +1,35 @@
 # Bitácora de LMR
 
+## 2026-12-13 · Versión de la demo
+
+Se asignó la revisión `d302f39c-e31b-4807-92ca-6575c2f33865` en `content/lmr/panel-media.json` a la actualización conjunta de marcas, equipo y servicios. Para verificar el despliegue, comparar la cabecera `X-Solution-Revision` de la demo con el manifiesto de `main` y el contenido de Empresa y Servicios con el sitio generado.
+
+## 2026-12-13 · Tableros de comando y control
+
+En `content/lmr/{textos,site,servicios,servicios-ui}.json` se reemplazó la oferta de programación por montaje y conexionado de tableros. Se retiraron de la ficha general las prestaciones de software y calibración no confirmadas. Las seis fichas de proyectos se conservaron. El filtro `automatizacion-control`, el ancla `#automatizacion` y el parámetro `?servicio=automatizacion` siguen siendo compatibles con los enlaces existentes.
+
+Los cambios en `apps/lmr/services-page.mjs`, `apps/lmr/visuals.mjs`, `shared/styles/home.css` y `shared/styles/services-catalog.css` acompañan la nueva ilustración de [[10_UI_UX_Diseno]]. `scripts/build.mjs` y `shared/layout.mjs` generan la vista previa social y su texto alternativo. `tests/site.test.mjs` comprueba la oferta, el recurso, la consulta y los datos estructurados.
+
+Se verificaron los accesos de Inicio, la apertura y el cierre de la ficha, el filtro y la selección del servicio en Contacto en Chrome a 320, 390, 768, 1024, 1280 y 1440 px. Sin envíos, cambios en otras aplicaciones ni publicación.
+
+Pasaron `npm run check`, las 39 pruebas y `npm run build:demo`. Se comprobaron 250 referencias locales a páginas y recursos de la demo. La vista local, el paquete de demo y la compilación de prueba de producción quedaron sin menciones a PLC en HTML, CSS, JavaScript y JSON.
+
+## 2026-12-13 · Ingeniería y ejecución
+
+Se actualizó la portada de Servicios en `content/lmr/textos.json` y `shared/styles/services-catalog.css`. El título abarca todas las especialidades. La bajada explica el trabajo del plano a la puesta en marcha. Se adaptó `tests/site.test.mjs` para validar el alcance de la portada sin exigir la sigla PLC en Servicios.
+
+Se revisaron las cinco páginas y las seis fichas de proyectos. El seguimiento de los cambios de alcance está en [[05_Pendientes]]. Cambios locales, sin publicación.
+
+Pasaron `npm run check`, las 39 pruebas y `npm run build:demo`. En Chrome se comprobaron los enlaces, la alineación de los rótulos y la ausencia de desbordes en ocho anchos de 320 a 1440 px.
+
+## 2026-12-13 · Marcas y equipo de LMR
+
+Sobre la última publicación del panel se actualizaron `content/lmr/site.json`, `empresa.json` y `textos.json`. Se retiró del listado general el número asociado al integrante que salió del equipo. Se incorporaron los originales de [NOTIFIER by Honeywell](https://buildings.honeywell.com/es/es/products/by-brand/notifier) y [Prysmian](https://www.prysmian.com/en/media), en su versión para fondo blanco. El build genera las variantes WebP.
+
+Los componentes de Empresa, los estilos de Inicio y Empresa y la validación admiten datos parciales. Las pruebas de integración comprueban los enlaces por tarjeta y los logos a partir de las respectivas listas. Ver [[10_UI_UX_Diseno]].
+
+Pasaron `npm run check`, las 39 pruebas de `npm test` y `npm run build:demo`. En Chrome se comprobaron las fichas de 320 a 1440 px y el carrusel en escritorio y celular. Versión local pendiente de publicación.
+
 ## 2026-11-18 — Corrección21 de fichas públicas
 
 La demo20 ocultaba ejemplos al forzar projectPlaceholders:false; usuario necesitaba ver toda la estructura que aprobó en local. Se activa true solo en demo provisional, manteniendo fuente privada excluida y producción definitiva sin ejemplos. Commit296013b, build525ec2cf-c037-4f06-be2c-b89f9dc5cd89 success.39 pruebas/check/build,84 recursos y comparación de seis dossiers por hash iguales al local. Doce casos1440/390 de apartados/galería/cierres correctos. Cero correos;155 registros/cuatro borradores del panel conservados en refresco de hash. [[21_Fichas_Completas_Demo]] documenta causa y evidencia.

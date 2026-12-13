@@ -108,22 +108,34 @@ html { scroll-behavior: smooth; scroll-padding-top: 0; }
 }
 
 /* Portraits and direct contacts: the frame stays ready for the real photos. */
-.company-directory{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.company-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .company-person{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 7px 24px #102b4707}
 .company-person-portrait{position:relative;isolation:isolate;width:100%;aspect-ratio:3/4;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#ffffff90 0 29%,transparent 29.5%),linear-gradient(140deg,#ecf5fc,#d7e9f6)}
 .company-person-portrait>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;transition:transform 280ms var(--ease-out)}
-#contenido .company-initials{font-size:76px;line-height:1;font-weight:600;letter-spacing:-.04em;color:var(--action)}
+.company-person-portrait--empty{aspect-ratio:5/3;max-height:200px;background:linear-gradient(140deg,#ecf5fc,#d7e9f6)}
+#contenido .company-initials{display:grid;place-items:center;width:2.1em;aspect-ratio:1;border-radius:50%;background:#ffffff90;font-size:clamp(46px,4vw,58px);line-height:1;font-weight:600;letter-spacing:-.04em;color:var(--action)}
 .company-person-actions{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:14px;padding:32px 18px 20px;background:linear-gradient(transparent,#102b47b8);opacity:1;transform:none}
 .company-person-actions a{display:grid;place-items:center;width:50px;height:50px;flex:none;border-radius:50%;border:1px solid #ffffffc7;background:#fff;color:var(--action);box-shadow:0 5px 15px #102b4720}
 .company-person-actions svg{width:24px;height:24px}
 .company-person-actions a:focus-visible{outline:3px solid #fff;outline-offset:4px;box-shadow:0 0 0 7px var(--action)}
 .company-person-info{padding:24px}
-.company-person h3{font-size:25px;line-height:1.3;letter-spacing:-.03em;margin:0 0 10px}
+.company-person h3{font-size:25px;line-height:1.3;letter-spacing:-.03em;margin:0 0 10px;text-wrap:balance}
 #contenido .company-person-info>p{font-size:16px;line-height:1.65;color:var(--muted);margin:0}
 .company-person-contacts{display:grid;gap:5px;margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}
 .company-person-contacts a{display:flex;align-items:center;gap:11px;min-height:44px;color:var(--action);font-size:15px;line-height:1.5;min-width:0;border-radius:3px}
 .company-person-contacts span{min-width:0;overflow-wrap:anywhere}
 .company-person-contacts svg{width:20px;height:20px;flex:none}
+@media(min-width:1280px){
+  .company-directory{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .company-person-info{padding:20px 16px}
+  .company-person h3{font-size:clamp(19px,1.48vw,22px)}
+  .company-person-contacts a{font-size:14px;gap:8px}
+  .company-person-contacts span{letter-spacing:-.02em}
+}
+@media(hover:none),(pointer:coarse){
+  .company-person-portrait--empty:has(.company-person-actions){padding-bottom:60px;min-height:184px}
+  .company-person-portrait--empty .company-person-actions{padding:0 16px 14px;background:none}
+}
 
 /* A contained highlight gives the quality objectives their own visual weight. */
 .company-objectives{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;padding:36px 40px;margin-top:42px;border:1px solid #234d73;border-radius:12px;background:linear-gradient(110deg,#102b47,#204e78);color:#fff;box-shadow:0 12px 28px #102b4714}
@@ -170,7 +182,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 0; }
 }
 .company-person-portrait:focus-within .company-person-actions{opacity:1;transform:none;transition:none}
 @media(max-width:1100px){
-  .company-directory,.company-references{gap:22px}
+  .company-references{gap:22px}
   .company-person-info,.company-reference-copy{padding:22px}
   .company-person h3{font-size:24px}
   .company-reference-cover{padding-inline:16px;gap:12px}
@@ -180,9 +192,6 @@ html { scroll-behavior: smooth; scroll-padding-top: 0; }
   .company-contact-action{gap:14px}
 }
 @media(max-width:900px) and (min-width:761px){
-  .company-directory{grid-template-columns:minmax(0,1fr);max-width:none}
-  .company-person{display:grid;grid-template-columns:220px minmax(0,1fr)}
-  .company-person-info{align-self:center}
   .company-references{grid-template-columns:1fr}
   .company-reference{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}
   .company-reference-cover{height:100%;min-height:210px;border:0;border-right:1px solid #d3e1eb;justify-content:center;flex-wrap:wrap}
@@ -190,10 +199,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 0; }
   .company-contact-action{justify-content:start}
 }
 @media(max-width:760px){
-  .company-directory{grid-template-columns:minmax(0,1fr);gap:26px;max-width:440px;margin-inline:auto}
+  .company-directory{grid-template-columns:minmax(0,1fr);max-width:440px;margin-inline:auto}
   .company-person h3{font-size:25px}
-  #contenido .company-initials{font-size:70px}
-  .company-person-info{padding:24px}
+  #contenido .company-initials{font-size:58px}
   .company-person-contacts a{font-size:16px}
   .company-objectives{grid-template-columns:minmax(0,1fr);gap:26px;padding:28px 26px;margin-top:34px}
   .company-objectives h3{font-size:28px}
@@ -220,10 +228,6 @@ html { scroll-behavior: smooth; scroll-padding-top: 0; }
 .company-reference-cover.project-visual .company-technical-illustration{width:174px;height:130px;max-width:60%;margin-inline:auto}
 .company-reference-cover.project-visual .project-visual-client{width:64px;height:44px}
 @media(max-width:760px){
-  .company-person-portrait.company-person-portrait--empty{aspect-ratio:5/3;max-height:200px}
-  .company-person-portrait--empty .company-initials{font-size:58px!important}
-  .company-person .company-person-info{padding:22px}
-  .company-directory{gap:22px}
   body[data-page="empresa/"] .company-identity{padding-block:38px 32px}
   body[data-page="empresa/"] .company-method{padding-block:38px}
   body[data-page="empresa/"] .company-team{padding-block:38px}

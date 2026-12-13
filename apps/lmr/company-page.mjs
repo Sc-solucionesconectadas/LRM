@@ -1,13 +1,22 @@
 import {formatted as f} from '../../shared/inline-format.mjs';
 import { escapeHtml as e, richText as r, headingText as h, arrow } from '../../shared/html.mjs';
 import { picture } from '../../shared/layout.mjs';
-import { companyIllustration, mailIcon, whatsappIcon, qualityIcon } from './company-icons.mjs';
+import { companyIllustration, mailIcon, phoneIcon, whatsappIcon, qualityIcon } from './company-icons.mjs';
 import { projectCover } from './project-cover.mjs';
 
 export function companyContactLinks(person, iconOnly = false, labels = {}) {
   const links = [];
-  if (person.whatsapp) links.push(`<a href="https://wa.me/${e(person.whatsapp)}" target="_blank" rel="noopener noreferrer" aria-label="${e(labels.contactWhatsapp || 'WhatsApp de')} ${e(person.name)}">${whatsappIcon}${iconOnly ? '' : `<span>${e(person.phone)}</span>`}</a>`);
-  if (person.email) links.push(`<a href="mailto:${e(person.email)}" aria-label="${e(labels.contactEmail || 'Escribir a')} ${e(person.name)}">${mailIcon}${iconOnly ? '' : `<span>${e(person.email)}</span>`}</a>`);
+  if (person.whatsapp) {
+    links.push(`<a href="https://wa.me/${e(person.whatsapp)}" target="_blank" rel="noopener noreferrer" aria-label="${e(labels.contactWhatsapp || 'WhatsApp de')} ${e(person.name)}">${whatsappIcon}${iconOnly ? '' : `<span>${e(person.phone || 'WhatsApp')}</span>`}</a>`);
+  } else if (person.phone) {
+    const number = person.phone.replace(/\s/g, '');
+    links.push(`<a href="tel:${e(number)}" aria-label="${e(labels.contactPhone || 'Llamar a')} ${e(person.name)}">${phoneIcon}${iconOnly ? '' : `<span>${e(person.phone)}</span>`}</a>`);
+  }
+  if (person.email) {
+    const email = e(person.email);
+    const label = iconOnly ? '' : `<span>${email.replace('@', '<wbr>@')}</span>`;
+    links.push(`<a href="mailto:${email}" aria-label="${e(labels.contactEmail || 'Escribir a')} ${e(person.name)}">${mailIcon}${label}</a>`);
+  }
   return links.join('');
 }
 
@@ -22,6 +31,16 @@ export function companyPortrait(ctx, person) {
 
 export function renderCompany(ctx) {
   const c = ctx.copy.company;
+  const team = ctx.company.team.map(person => {
+    const contacts = companyContactLinks(person, false, c);
+    return `<article class="company-person" data-company-person data-reveal>
+      ${companyPortrait(ctx, person)}
+      <div class="company-person-info">
+        <h3>${f(person,'name')}</h3><p>${f(person,'role')}</p>
+        ${contacts ? `<div class="company-person-contacts">${contacts}</div>` : ''}
+      </div>
+    </article>`;
+  }).join('');
   const references = c.experienceCases.map(item => {
     const project = ctx.projects.find(project => project.id === item.projectId);
     if (!project) return '';
@@ -39,7 +58,7 @@ export function renderCompany(ctx) {
     <div class="company-method-visual"><div class="company-chapter-heading"><h2 id="company-method-title">${h(c.processTitle)}</h2></div><p>${r(c.processIntro)}</p><figure>${picture(ctx, 'empresa', c.imageAlt, { sizes: '(max-width: 760px) 90vw, 42vw' })}</figure></div>
     <div class="company-method-track" data-method-track><span class="company-method-connector" aria-hidden="true"></span><ol>${c.method.map((item, i) => `<li data-company-step data-reveal><span class="company-step-number" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><div><h3>${e(item.title)}</h3><p>${r(item.text)}</p><p>${r(item.detail)}</p></div></li>`).join('')}</ol></div>
   </div><div class="container"><div class="company-objectives" data-reveal><div><span class="company-quality-mark" aria-hidden="true">${qualityIcon}</span><h3>${h(c.objectivesTitle)}</h3></div><div class="company-objectives-copy"><p>${r(c.objectivesText)}</p><p>${r(c.objectivesTeam)}</p></div></div></div></section>
-  <section class="container company-team company-chapter" id="equipo" data-company-chapter tabindex="-1" aria-labelledby="company-team-title"><div class="company-team-heading"><div class="company-chapter-heading"><h2 id="company-team-title">${h(c.teamTitle)}</h2></div><p class="company-team-intro">${r(c.teamIntro)}</p></div><div class="company-directory">${ctx.company.team.map(person => `<article class="company-person" data-company-person data-reveal>${companyPortrait(ctx, person)}<div class="company-person-info"><h3>${f(person,'name')}</h3><p>${f(person,'role')}</p><div class="company-person-contacts">${companyContactLinks(person, false, c)}</div></div></article>`).join('')}</div></section>
+  <section class="container company-team company-chapter" id="equipo" data-company-chapter tabindex="-1" aria-labelledby="company-team-title"><div class="company-team-heading"><div class="company-chapter-heading"><h2 id="company-team-title">${h(c.teamTitle)}</h2></div><p class="company-team-intro">${r(c.teamIntro)}</p></div><div class="company-directory">${team}</div></section>
   <section class="company-experience company-chapter" id="experiencia" data-company-chapter tabindex="-1" aria-labelledby="company-experience-title"><div class="container"><div class="company-experience-inner"><h2 id="company-experience-title">${h(c.experienceTitle)}</h2><p>${r(c.experienceText)}</p></div><div class="company-references">${references}</div><div class="company-experience-footer"><a class="button button-outline" href="${ctx.href('referencias/')}">${e(c.experienceCta)} ${arrow}</a></div></div></section>
   <section class="container company-contact" data-reveal><div><h2>${h(c.closeTitle)}</h2><p>${r(c.closeText)}</p></div><div class="company-contact-action"><a class="button company-contact-button" href="${ctx.href('contacto/')}">${e(c.closeCta)} ${arrow}</a></div></section>`;
 }

@@ -8,7 +8,7 @@ const drawings = {
   documents: '<path d="M48 23h47l16 16v54H48zM95 23v16h16M55 17h48l15 15v45"/><path d="M59 50l4 4 7-8m7 5h23M59 67l4 4 7-8m7 5h23M59 84h40"/>',
   industry: '<path d="M30 93V48l29 14V40l30 19V28h17v65zM25 93h110M42 75h9m18 0h9m18 0h10M42 84h9m18 0h9m18 0h10M93 20h11"/>',
   power: '<path d="M40 25h80v70H40zM40 43h80M66 43v52m28-52v52M50 32h8m20 0h8m20 0h6M52 57v12m26-12v12m28-12v12M35 99h90M64 18h32"/><circle cx="53" cy="82" r="3"/><circle cx="80" cy="82" r="3"/><circle cx="107" cy="82" r="3"/>',
-  control: '<rect x="30" y="32" width="100" height="53" rx="4"/><path d="M53 32v53m19-53v53m19-53v53m19-53v53M34 25h92M34 92h92M38 42h8m-8 9h8"/><g fill="currentColor"><circle cx="62" cy="44" r="2"/><circle cx="81" cy="44" r="2"/><circle cx="100" cy="44" r="2"/><circle cx="119" cy="44" r="2"/></g><path d="M61 60v12m19-12v12m19-12v12m19-12v12"/>',
+  control: '<rect x="40" y="16" width="80" height="80" rx="4"/><path d="M48 23h64v66H48zM40 36h5m-5 40h5m69-24v11"/><circle cx="64" cy="38" r="5"/><circle cx="80" cy="38" r="5"/><circle cx="96" cy="38" r="5"/><path d="M59 53h10m6 0h10m6 0h10"/><circle cx="69" cy="72" r="9"/><circle cx="91" cy="72" r="9"/><path d="M69 72l5-6m17 6-5-6"/>',
   network: '<rect x="32" y="20" width="96" height="75" rx="4"/><path d="M32 40h96M32 62h96M41 30h8m7 0h8m-23 21h78m-78 22h78M45 81v8m14-8v8m14-8v8m14-8v8m14-8v8m14-8v8"/><circle cx="115" cy="30" r="2"/>'
 };
 
