@@ -1,5 +1,9 @@
 # UI, UX y diseño
 
+## 2026-12-13 · Contenido editable
+
+El inicio distingue título corto y resumen de los textos extensos del servicio. Los vínculos de las tarjetas, el diagrama y los accesos del encabezado comprueban el destino antes de agregar un ancla. Una imagen cargada tiene prioridad sobre la ilustración e incluye texto alternativo. Las categorías sin servicios se omiten.
+
 ## 2026-12-13 · Tableros de comando y control
 
 La tarjeta y el diálogo de Servicios usan una ilustración de catálogo con texto alternativo. El archivo `apps/lmr/assets/source/tablero-comando.png` se sirve en WebP de 240, 480 y 1000 px. Se muestra completo con `object-fit: contain`. La alternativa de la lámina compartida también es un tablero. El efecto de acercamiento respeta la preferencia de movimiento reducido.

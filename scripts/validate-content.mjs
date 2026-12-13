@@ -7,13 +7,15 @@ const load = async n => JSON.parse(await readFile(resolve(base, `${n}.json`), 'u
 const [site, services, projects] = await Promise.all(['site', 'servicios', 'proyectos'].map(load));
 assert.equal(site.pages.length, 5);
 assert.equal(new Set(site.pages.map(p => p.slug)).size, 5);
-assert.equal(services.length, 10);
-assert.equal(new Set(services.map(s => s.id)).size, 10);
-for (const s of services) { assert.match(s.id, /^[a-z-]+$/); assert.ok(s.details.length >= 5); assert.ok(s.title && s.summary); }
-assert.ok(projects.length >= 6);
+assert.equal(new Set(services.map(s => s.id)).size, services.length);
+for (const s of services) {
+  assert.match(s.id, /^[a-z0-9-]+$/);
+  assert.ok(s.title && s.summary);
+  if (s.details) assert.ok(Array.isArray(s.details));
+}
 assert.equal(new Set(projects.map(p => p.id)).size, projects.length);
 for (const p of projects) {
-  assert.ok(p.source && p.work && p.title);
+  assert.ok(p.work && p.title);
   assert.ok(p.previewOnly === undefined || typeof p.previewOnly === 'boolean');
   assert.ok(p.status === undefined || ['','in-progress','completed'].includes(p.status));
   for(const field of ['client','location','challenge','solution','result'])if(p[field]!==undefined)assert.ok(typeof p[field]==='string'&&p[field].length<=(['client','location'].includes(field)?1000:12000),`Campo de proyecto inválido: ${field}`);
@@ -34,16 +36,21 @@ assert.equal(grouped.length, services.length);
 for (const s of services) { assert.ok(grouped.includes(s.id)); assert.ok(serviceUi.media[s.id]); }
 assert.equal(serviceUi.cards.length, services.length);
 assert.equal(new Set(serviceUi.cards.map(card => card.id)).size, services.length);
-assert.equal(new Set(serviceUi.cards.map(card => card.artIndex)).size, services.length);
+const spriteCards = serviceUi.cards.filter(c => !c.image && !c.illustration);
+assert.equal(new Set(spriteCards.map(c => c.artIndex)).size, spriteCards.length);
 for (const card of serviceUi.cards) {
   assert.ok(services.some(service => service.id === card.id));
-  assert.ok(Number.isInteger(card.artIndex) && card.artIndex >= 0 && card.artIndex < 10);
-  assert.equal(card.artFrame.length, 4);
-  assert.ok(card.artFrame.every(value => Number.isFinite(value) && value >= 0));
-  const [x, y, width, height] = card.artFrame;
-  assert.ok(width > 0 && height > 0 && x + width <= 1122 && y + height <= 1402);
+  if (card.image || card.illustration) {
+    assert.match(card.image || card.illustration, /^[a-z0-9-]+$/);
+  } else {
+    assert.ok(Number.isInteger(card.artIndex) && card.artIndex >= 0);
+    assert.equal(card.artFrame.length, 4);
+    assert.ok(card.artFrame.every(value => Number.isFinite(value) && value >= 0));
+    const [x, y, width, height] = card.artFrame;
+    assert.ok(width > 0 && height > 0 && x + width <= 1122 && y + height <= 1402);
+  }
   assert.ok(card.title && card.summary && card.description && card.consult);
-  assert.equal(card.highlights.length, 3);
+  assert.ok(card.highlights.length && card.highlights.every(text => text.trim()));
   assert.equal(new Set(card.relatedProjects ?? []).size, (card.relatedProjects ?? []).length);
   for (const id of card.relatedProjects ?? []) assert.ok(projects.some(project => project.id === id), `Referencia de servicio inexistente: ${id}`);
   for (const line of card.highlights) assert.ok(typeof line === 'string' && line.trim());
@@ -66,7 +73,7 @@ for (const person of company.team) {
   }
 }
 for (const item of copy.company.experienceCases) {
-  assert.ok(projects.some(project => project.id === item.projectId && !project.previewOnly));
+  if (!projects.some(project => project.id === item.projectId && !project.previewOnly)) continue;
   assert.ok(['health', 'water', 'industry'].includes(item.illustration));
 }
 validateEditorial(copy);

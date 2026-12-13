@@ -1,5 +1,11 @@
 # Bitácora de LMR
 
+## 2026-12-13 · Etapa 2 del panel
+
+El inicio usa hasta cuatro servicios en orden, prioriza los elegidos y completa con los visibles. Los accesos a especialidades retiradas llevan al listado. Las fichas de proyecto se abren desde el inicio aunque no tengan fotos. Cinco ilustraciones se guardaron con los píxeles de sus recortes originales para que el panel y la web puedan usar la misma portada.
+
+Se verificaron los destinos al ocultar cada servicio y con dos servicios visibles. El validador ahora admite cantidades variables, altas con foto propia y proyectos sin datos internos. Las pruebas en QA usan su propio inventario de publicaciones y borradores.
+
 ## 2026-12-13 · Versión de la demo
 
 Se asignó la revisión `d302f39c-e31b-4807-92ca-6575c2f33865` en `content/lmr/panel-media.json` a la actualización conjunta de marcas, equipo y servicios. Para verificar el despliegue, comparar la cabecera `X-Solution-Revision` de la demo con el manifiesto de `main` y el contenido de Empresa y Servicios con el sitio generado.

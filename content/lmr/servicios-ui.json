@@ -108,6 +108,7 @@
     {
       "id": "media-tension",
       "artIndex": 0,
+      "illustration": "ilustracion-media-tension",
       "title": "Media tensión y distribución eléctrica",
       "summary": "Ingeniería, celdas y cableado para la distribución de energía en obras de media tensión.",
       "description": "Desarrollamos **ingeniería e instalamos celdas y cableado** para obras de media tensión. Coordinamos el equipamiento MT/BT y los requisitos técnicos de cada proyecto.",
@@ -129,6 +130,7 @@
     {
       "id": "baja-tension",
       "artIndex": 1,
+      "illustration": "ilustracion-baja-tension",
       "title": "Baja tensión y tableros eléctricos",
       "summary": "Instalaciones, distribución de energía y tableros para alimentar, proteger y comandar los equipos de tu obra.",
       "description": "Integramos **instalaciones de baja tensión y tableros eléctricos**, desde la distribución de energía hasta el comando y la protección de equipos.",
@@ -247,6 +249,7 @@
     {
       "id": "redes-y-fibra",
       "artIndex": 6,
+      "illustration": "ilustracion-redes-y-fibra",
       "title": "Redes de datos y fibra óptica",
       "summary": "Diseño, instalación y certificación de cableado estructurado y fibra óptica, con mediciones e informes.",
       "description": "Integramos **redes de cobre y fibra óptica**, desde el tendido y la organización del rack hasta las mediciones y la documentación de resultados.",
@@ -268,6 +271,7 @@
     {
       "id": "seguridad",
       "artIndex": 7,
+      "illustration": "ilustracion-seguridad",
       "title": "Seguridad electrónica y comunicaciones",
       "summary": "Detección de incendios, control de acceso, videovigilancia y comunicaciones integradas a la infraestructura de tu obra.",
       "description": "Integramos **sistemas de seguridad electrónica y comunicaciones** con las instalaciones eléctricas, según las prestaciones y el equipamiento definidos para cada obra.",
@@ -289,6 +293,7 @@
     {
       "id": "electromecanica",
       "artIndex": 8,
+      "illustration": "ilustracion-electromecanica",
       "title": "Infraestructura electromecánica",
       "summary": "Instalaciones eléctricas para bombas, motores, climatización y respaldo, coordinadas con las demás especialidades de la obra.",
       "description": "Resolvemos la **infraestructura eléctrica asociada a equipos electromecánicos**, coordinando alimentación, comando y sistemas auxiliares con las otras especialidades de obra.",

@@ -3,14 +3,15 @@ import { escapeHtml as e, richText as r, headingText as h, arrow } from '../../s
 import { picture } from '../../shared/layout.mjs';
 
 function illustration(ctx, card, eager = false) {
-  if (card.image && ctx.images[card.image]) return `<div class="service-art service-art--photo">${picture(ctx,card.image,card.imageAlt || card.title,{eager,sizes:'(max-width: 760px) 90vw, 420px'})}</div>`;
+  const key = card.image || card.illustration;
+  if (key && ctx.images[key]) return `<div class="service-art service-art--photo">${picture(ctx,key,card.imageAlt || card.title,{eager,sizes:'(max-width: 760px) 90vw, 420px'})}</div>`;
   const [x, y, width, height] = card.artFrame;
   const image = ctx.images['servicios-ilustraciones'].at(-1);
-  return `<div class="service-art" aria-hidden="true"><span class="service-art-window" style="--art-ratio:${width / height};--art-width:${image.width / width * 100}%;--art-height:${image.height / height * 100}%;--art-x:${-x / width * 100}%;--art-y:${-y / height * 100}%">${picture(ctx, 'servicios-ilustraciones', '', { eager, sizes: '(max-width: 600px) 180vw, (max-width: 1000px) 90vw, 780px' })}</span></div>`;
+  return `<div class="service-art" ><span class="service-art-window" style="--art-ratio:${width / height};--art-width:${image.width / width * 100}%;--art-height:${image.height / height * 100}%;--art-x:${-x / width * 100}%;--art-y:${-y / height * 100}%">${picture(ctx, 'servicios-ilustraciones', card.imageAlt || card.title, { eager, sizes: '(max-width: 600px) 180vw, (max-width: 1000px) 90vw, 780px' })}</span></div>`;
 }
 
 export function renderServices(ctx) {
-  const c = ctx.copy.services, groups = ctx.serviceUi.groups;
+  const c = ctx.copy.services, groups = ctx.serviceUi.groups.filter(g => g.services.length);
   const cards = ctx.serviceUi.cards.map((card, index) => {
     const group = groups.find(g => g.services.includes(card.id));
     const references = (card.relatedProjects || []).map(id => ctx.projects.find(project => project.id === id)).filter(Boolean);
