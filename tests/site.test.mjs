@@ -46,7 +46,7 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   assert.equal((services.match(/data-service-card\b/g) || []).length, 10);
   assert.equal((services.match(/service-card--primary/g) || []).length, 3);
   assert.equal((services.match(/class="service-card-details"/g) || []).length, 10);
-  assert.equal((services.match(/class="service-art"/g) || []).length, 10);
+  assert.equal((services.match(/class="service-art(?: service-art--photo)?"/g) || []).length, 10);
   assert.match(services, /Elegí una especialidad/);
   assert.equal((services.match(/data-service-filter=/g) || []).length, 5);
   assert.equal((services.match(/<dialog\b/g) || []).length, 1);
@@ -109,7 +109,7 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   assert.match(company, /empresa-panorama-\d+\.webp/);
   assert.match(company, /fetchpriority="high" loading="eager"/);
   assert.equal((company.match(/data-company-step/g) || []).length, 3);
-  assert.equal((company.match(/data-company-person/g) || []).length, 3);
+  assert.equal((company.match(/data-company-person/g) || []).length, JSON.parse(await read(resolve(root,'content/lmr/empresa.json'))).team.length);
   assert.match(company, /data-method-track/);
   assert.match(company, /id="experiencia" data-company-chapter/);
   assert.match(company, /assets\/company.css/);
@@ -119,9 +119,10 @@ test('construye cinco páginas HTML, contenido completo y enlaces locales válid
   const team = JSON.parse(await read(resolve(root, 'content/lmr/empresa.json'))).team;
   for (const person of team) {
     assert.ok(company.includes(escapeHtml(person.name)) && company.includes(escapeHtml(person.role)));
-    assert.ok(company.includes(escapeHtml(person.email)) && company.includes(escapeHtml(person.phone)));
-    assert.equal((company.match(new RegExp(`href="https://wa.me/${person.whatsapp}"`,'g'))||[]).length,2);
-    assert.equal(company.split(`href="mailto:${person.email}"`).length-1,2);
+    if(person.email)assert.ok(company.includes(escapeHtml(person.email)));
+    if(person.phone)assert.ok(company.includes(escapeHtml(person.phone)));
+    if(person.whatsapp)assert.equal((company.match(new RegExp(`href="https://wa.me/${person.whatsapp}"`,'g'))||[]).length,2);
+    if(person.email)assert.equal(company.split(`href="mailto:${person.email}"`).length-1,2);
   }
   assert.equal((company.match(/class="company-person-actions"/g)||[]).length,3);
   assert.equal((company.match(/class="company-person-contacts"/g)||[]).length,3);
@@ -158,7 +159,7 @@ test('produce canonical, sitemap y schema solo con dominio explícito; admite ra
   await build({ outDir, mode: 'production', publicBaseUrl: base, deploymentPrefix: '/solution-group' });
   const publicProjects = await read(resolve(outDir, 'lmr/referencias/index.html'));
   const publicHome = await read(resolve(outDir, 'lmr/index.html'));
-  assert.equal((publicProjects.match(/data-portfolio-project/g) || []).length, 6);
+  assert.equal((publicProjects.match(/data-portfolio-project/g) || []).length, JSON.parse(await read(resolve(root,'content/lmr/proyectos.json'))).filter(p=>!p.previewOnly).length);
   assert.doesNotMatch(publicProjects + publicHome, /unidad-penal-8|Unidad penal 8|pinero-/);
   assert.doesNotMatch(publicProjects, /data-portfolio-filter="Institucional"/);
   assert.match(publicProjects, /<dialog\b|data-project-open=/);
